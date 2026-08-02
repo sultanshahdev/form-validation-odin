@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <form novalidate>
+                    
+                    <div class="email-input-container">
+                        <label for="email">
+                            E-mail
+                        </label>
+                        <input type="email" id="email" name="email-adress" required>
+                        <span class="error-message">
+                        </span>
+
+                    </div>
+                    <fieldset class="location-info">
+                    <div class="country-input-container">
+                        <label for="country">
+                            Country
+                        </label>
+                        <select id="country" name="country" required>
+                            <option value="ch">Switzerland</option>
+                            <option value="fr">France</option>
+                            <option value="de">Germany</option>
+                            <option value="nl">Netherlands</option>
+                        </select>
+
+                        </select>
+                        <span class="error-message">
+                        </span>
+
+                    </div>
+                    <div class="postalcode-input-container">
+                        <label for="postalcode">
+                            Postal Code
+                        </label>
+                        <input type="text" id="postalcode" name="postalcode" required>
+                        <span class="error-message">
+
+                        </span>
+                    </div>
+                    </fieldset>
+
+                    <fieldset class="password-validation">
+                    <div class="password-input-container">
+                        <label for="password">
+                            Password
+                        </label>
+                        <input type="password" id="password" name="password" required minlength="8" maxlength="16">
+                        <span class="error-message">
+
+                        </span>
+                    </div>
+                     <div class="confirm-password-input-container">
+                        <label for="confirm-password">
+                            Confirm Password
+                        </label>
+                        <input type="password" id="confirm-password" minlength='8' maxlength='16' name="confirm-password" required>
+                        <span class="error-message">
+                        </span>
+                    </div>
+                    </fieldset>
+                    <button>
+                        Submit
+                    </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

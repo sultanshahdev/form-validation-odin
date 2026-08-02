@@ -1,0 +1,62 @@
+body
+{
+    width:100%;
+    height:100%;
+}
+*
+{
+    padding:0;
+    margin:0;
+}
+fieldset
+{
+    border:none;
+}
+main
+{
+    display:flex;
+    justify-content:center;
+    
+}
+.form-container
+{
+    display:flex;
+
+    height:500px;
+}
+div,form
+{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+form
+{
+    gap:18px;
+}
+.error-message 
+{
+    padding: 0 0.5rem;
+}
+
+fieldset div
+{
+    gap:10px;
+}
+input,button
+{
+    width:200px;
+    height:20px;
+    border-radius:8px;
+    border: 2px solid black;
+}
+input:user-invalid
+{
+    border-color:red;
+}
+button
+{
+    width:80px;
+    height:30px;
+    align-self:center;
+}
